@@ -86,7 +86,7 @@ Developed an interactive three-page Power BI dashboard to analyze hospital opera
 
 Provides a high-level summary of hospital operations and overall performance.
 
-**Dashboard Screenshot:** ![Executive Overview](Dasboard_screenshots/Executive-Overview.png)
+**Dashboard Screenshot:** ![Executive Overview](Dashboard_screenshots/Executive-Overview.png)
 
 ### Page 2: Appointment & Patient Analysis
 
@@ -123,15 +123,15 @@ Hospital-Management-Analytics/
 │
 ├── Dashboard_Screenshots/
 │   ├── Executive_Overview.png
-│   ├── Appointment_Analysis.png
-│   └── Doctor_Treatment_Revenue.png
+│   ├── Appointment_Treatment_Analysis.png
+│   └── Treatment_Revenue.png
 │
 ├── Raw_Datasets/
-│   ├── patients.csv
-│   ├── doctors.csv
 │   ├── appointments.csv
-│   ├── treatments.csv
-│   └── billing.csv
+│   ├── billing.csv
+│   ├── doctors.csv
+│   ├── patients.csv
+│   └── treatments.csv
 │
 ├── Hospital_Management_Analytics_Dashboard.pdf
 │
