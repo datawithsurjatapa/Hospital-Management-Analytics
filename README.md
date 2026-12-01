@@ -104,15 +104,13 @@ Analyzes doctor performance, treatment activities, and hospital revenue collecti
 
 ## 🔍 Key Insights
 
-The analysis revealed several important findings:
+- **Appointment Management:** Out of 200 appointments, only 23% were completed, while 26% were no-shows and 25.5% were cancelled. This highlights potential gaps in appointment management and patient attendance.
 
-- **Appointment Completion:** Out of 200 appointments, 46 were marked as completed, representing a 23% completion rate.
-- **Treatment & Billing Records:** All 200 appointments had associated treatment and billing records, including appointments not marked as completed.
-- **Revenue Observation:** Approximately 77% of the billed revenue (₹4,27,149) was associated with appointments that were not marked as completed.
-- **Revenue Collection:** The overall revenue collection rate was 31.5%.
-- **Payment Status:** 35% of the recorded payment amount was associated with failed payment statuses.
+- **Patient & Doctor Analysis:** Patient distribution and appointment outcomes across doctors provide insights into workload distribution, appointment patterns, and areas requiring operational attention.
 
-These findings highlight potential inconsistencies between appointment completion, treatment records, and billing activities. They also indicate opportunities to improve payment collection and operational monitoring. Investigate the association between billing and non-completed appointments further, and do not automatically interpret it as revenue loss.
+- **Treatment Performance:** Chemotherapy recorded the highest treatment volume (49) and the highest revenue contribution, making it a major contributor to hospital treatment activity and revenue.
+
+- **Revenue & Collection:** Out of approximately 551K in billed revenue, only 173K was recorded as paid revenue, resulting in a collection rate of 31.5%. This highlights an opportunity to improve payment follow-ups and revenue collection efficiency.
 
 ---
 
