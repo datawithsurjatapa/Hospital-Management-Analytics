@@ -3,7 +3,7 @@ Data Analytics Project using Python, PostgreSQL, Power BI, and Claude AI with MC
 
 ## 📌 Project Overview
 
-The Hospital Management Analytics Dashboard is an end-to-end data analytics project developed to analyze hospital operations, patient appointments, doctor performance, treatment activities, and revenue collection.
+The Hospital Management Analytics project is an end-to-end data analytics project developed to analyze hospital operations, patient appointments, doctor performance, treatment activities, and revenue collection.
 
 The project uses Python for data cleaning and preprocessing, PostgreSQL for SQL-based analysis, and Power BI for interactive dashboard development. Claude AI was integrated with Power BI through an MCP server to support selected analytical workflows, particularly DAX measure creation.
 
@@ -86,19 +86,19 @@ Developed an interactive three-page Power BI dashboard to analyze hospital opera
 
 Provides a high-level summary of hospital operations and overall performance.
 
-**Dashboard Screenshot:** ![Executive Overview](Dashboard_screenshots/Executive-Overview.png)
+ ![Executive Overview](Dashboard_screenshots/Executive-Overview.png)
 
 ### Page 2: Appointment & Patient Analysis
 
 Focuses on patient visits, appointment trends, and appointment outcomes.
 
-**Dashboard Screenshot:** ![Appointment & Patient Analysis](Dashboard_screenshots/Appointment-Patient-Analysis.png)
+ ![Appointment & Patient Analysis](Dashboard_screenshots/Appointment-Patient-Analysis.png)
 
 ### Page 3: Doctor, Treatment & Revenue Analysis
 
 Analyzes doctor performance, treatment activities, and hospital revenue collection.
 
-**Dashboard Screenshot:** ![Doctor, Treatment & Revenue Analysis](Dashboard_screenshots/Treatment-Revenue-Analysis.png)
+ ![Doctor, Treatment & Revenue Analysis](Dashboard_screenshots/Treatment-Revenue-Analysis.png)
 
 ---
 
