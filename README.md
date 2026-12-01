@@ -57,7 +57,7 @@ The project consists of five interconnected datasets containing information abou
 
 ### 2. PostgreSQL Analysis
 
-Imported the five datasets into PostgreSQL and performed SQL-based analysis using JOINs, aggregate functions, filtering, and grouping to extract meaningful insights from the hospital data.
+Imported the five datasets into PostgreSQL and ran SQL queries using JOINs, aggregate functions, filtering, and grouping to extract meaningful insights from the hospital data.
 
 **Key Analytical Questions:**
 
@@ -86,19 +86,19 @@ Developed an interactive three-page Power BI dashboard to analyze hospital opera
 
 Provides a high-level summary of hospital operations and overall performance.
 
-**Dashboard Screenshot:** [View Executive Overview](Dashboard_screenshots/executive_overview.png)
+**Dashboard Screenshot:** ![Executive Overview](Dasboard_screenshots/executive-overview.png)
 
 ### Page 2: Appointment & Patient Analysis
 
 Focuses on patient visits, appointment trends, and appointment outcomes.
 
-**Dashboard Screenshot:** [View Appointment & Patient Analysis](Dashboard_Screenshots/Appointment_Analysis.png)
+**Dashboard Screenshot:** ![Appointment & Patient Analysis](Dashboard_screenshots/appointment&patient_analysis.png)
 
 ### Page 3: Doctor, Treatment & Revenue Analysis
 
 Analyzes doctor performance, treatment activities, and hospital revenue collection.
 
-**Dashboard Screenshot:** [View Doctor, Treatment & Revenue Analysis](Dashboard_Screenshots/Doctor_Treatment_Revenue.png)
+**Dashboard Screenshot:** ![Doctor, Treatment & Revenue Analysis](Dashboard_screenshots/Treatment&Revenue_Analysis.png)
 
 ---
 
@@ -112,7 +112,7 @@ The analysis revealed several important findings:
 - **Revenue Collection:** The overall revenue collection rate was 31.5%.
 - **Payment Status:** 35% of the recorded payment amount was associated with failed payment statuses.
 
-These findings highlight potential inconsistencies between appointment completion, treatment records, and billing activities. They also indicate opportunities to improve payment collection and operational monitoring. The association between billing and non-completed appointments should be investigated further and should not automatically be interpreted as revenue loss.
+These findings highlight potential inconsistencies between appointment completion, treatment records, and billing activities. They also indicate opportunities to improve payment collection and operational monitoring. Investigate the association between billing and non-completed appointments further, and do not automatically interpret it as revenue loss.
 
 ---
 
@@ -148,7 +148,7 @@ Hospital-Management-Analytics/
 
 **Suryatapa Mukherjee**
 
-Aspiring Data Analyst | Python | SQL | PostgreSQL | Power BI | Excel
+Aspiring Data Analyst | Advanced Excel | SQL | Power BI | Python
 
 ---
 
@@ -157,6 +157,5 @@ Aspiring Data Analyst | Python | SQL | PostgreSQL | Power BI | Excel
 If you find this project interesting or useful, feel free to explore the repository and share your feedback.
 
 ⭐ If you like this project, don't forget to give this repository a star!
-to explore the repository and share your feedback.
 
 **Open to opportunities in Data Analytics, Business Intelligence, and Healthcare Analytics.**
